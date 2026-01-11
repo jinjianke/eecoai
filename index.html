@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI对话平台</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>AI对话平台</h1>
+            <div class="model-selector">
+                <label for="model">选择AI模型：</label>
+                <select id="model">
+                    <option value="deepseek">DeepSeek</option>
+                    <option value="doubao">豆包</option>
+                </select>
+            </div>
+        </header>
+        
+        <main class="chat-container">
+            <div id="chat-messages" class="chat-messages"></div>
+            
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <textarea id="user-input" placeholder="请输入您的问题..." rows="1"></textarea>
+                    <button id="send-btn" class="send-btn">发送</button>
+                </div>
+                <div class="api-key-input">
+                    <input type="password" id="api-key" placeholder="请输入API密钥">
+                    <button id="save-key" class="save-btn">保存密钥</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="api.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
